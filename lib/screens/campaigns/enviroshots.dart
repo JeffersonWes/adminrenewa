@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:renewa/data/campaigns_data.dart';
+import 'package:adminrenewa/data/campaigns_data.dart';
 
-import 'package:renewa/screens/campaigns/recycling.dart';
 
 class EnviroshotsScreen extends StatelessWidget {
   const EnviroshotsScreen({super.key});
@@ -49,7 +48,7 @@ class EnviroshotsScreen extends StatelessWidget {
                     physics: const NeverScrollableScrollPhysics(),
                     children: [
                       GestureDetector(
-                        onTap:(){ Navigator.of(context).push(MaterialPageRoute(builder: (ctx) => RecyclingScreen  (campaign: campaigns[13],)));},
+                        onTap:(){ },
                         child: const PathwayCard(
                           
                           image: 'assets/images/recycle.png',

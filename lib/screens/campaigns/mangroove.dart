@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:renewa/screens/campaigns/eventsman.dart';
+import 'package:adminrenewa/screens/campaigns/eventsman.dart';
 
 
 class MangroveScreen extends StatefulWidget {

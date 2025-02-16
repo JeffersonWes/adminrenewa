@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:renewa/models/campaign_model.dart';
-import 'package:renewa/screens/campaign_quests.dart';
+import 'package:adminrenewa/models/campaign_model.dart';
+
 
 class DripScreen extends StatefulWidget {
   final Campaign campaign;
@@ -259,11 +259,7 @@ class _DripScreenState extends State<DripScreen> {
                       foregroundColor: Colors.white,
                     ),
                     onPressed: () {
-                      Navigator.of(context).push(
-                        MaterialPageRoute(
-                          builder: (context) => CampaignQuestScreen(campaign: widget.campaign,collectionName: widget.campaign.collectionName!),
-                        ),
-                      );
+                      
                     },
                     label: const Text('View Quest'),
                     icon: const Icon(Icons.arrow_forward),

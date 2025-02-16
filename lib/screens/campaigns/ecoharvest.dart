@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:renewa/data/campaigns_data.dart';
-import 'package:renewa/screens/campaigns/covercropping.dart';
-import 'package:renewa/screens/campaigns/terrace.dart';
+import 'package:adminrenewa/data/campaigns_data.dart';
+
 
 class EcoHarvestScreen extends StatelessWidget {
   const EcoHarvestScreen({super.key});
@@ -49,7 +48,7 @@ class EcoHarvestScreen extends StatelessWidget {
                     physics: const NeverScrollableScrollPhysics(),
                     children: [
                       GestureDetector(
-                        onTap:(){ Navigator.of(context).push(MaterialPageRoute(builder: (ctx) => TerraceScreen(campaign: campaigns[3],)));},
+                        onTap:(){ },
                         child: const PathwayCard(
                           
                           image: 'assets/images/terrace.png',
@@ -57,7 +56,7 @@ class EcoHarvestScreen extends StatelessWidget {
                         ),
                       ),
                       GestureDetector(
-                        onTap:(){ Navigator.of(context).push(MaterialPageRoute(builder: (ctx) => CoverCroppingScreen()));},
+                        onTap:(){},
                         child: const PathwayCard(
                           image: 'assets/images/cc.png',
                           title: 'Cover Cropping',

@@ -1,9 +1,10 @@
+import 'package:adminrenewa/screens/green_campigns.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:renewa/screens/register_page.dart';
-import 'package:renewa/screens/splash.dart';
+import 'package:adminrenewa/screens/register_page.dart';
+import 'package:adminrenewa/screens/splash.dart';
 import 'firebase_options.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:google_fonts/google_fonts.dart';
@@ -62,7 +63,6 @@ class _AuthStateScreenState extends ConsumerState<AuthStateScreen> {
   
   @override
   Widget build(BuildContext context) {
-    final isOnboardingDone = ref.watch(onboardingProvider);
     return StreamBuilder<User?>(
       stream: FirebaseAuth.instance.authStateChanges(),
       builder: (context, snapshot) {
@@ -72,7 +72,7 @@ class _AuthStateScreenState extends ConsumerState<AuthStateScreen> {
         if (snapshot.hasData) {
           return const GreenCampignsScreen();
         } 
-          return isOnboardingDone? const RegistrationScreen():const OnboardingPage1();
+          return const RegistrationScreen();
         
       },
     );

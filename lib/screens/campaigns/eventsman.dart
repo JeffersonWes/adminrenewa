@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:renewa/models/campaign_model.dart';
-import 'package:renewa/data/campaigns_data.dart';
+import 'package:adminrenewa/models/campaign_model.dart';
+import 'package:adminrenewa/data/campaigns_data.dart';
 
 class MangroveEventsScreen extends StatelessWidget {
   MangroveEventsScreen({super.key});

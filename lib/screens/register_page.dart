@@ -2,8 +2,7 @@ import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
-import 'package:renewa/screens/about_us.dart';
-import 'package:renewa/screens/contactus_page.dart';
+
 
 final _firebaseAuth = FirebaseAuth.instance;
 
@@ -96,12 +95,7 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
               children: [
                 TextButton(
                           onPressed: () {
-                            Navigator.push(
-                              context,
-                              MaterialPageRoute(
-                                builder: (context) =>const ContactUsScreen(),
-                              ),
-                            );
+                            
                           },
                           child: const Text(
                             'Contact Us',
@@ -114,11 +108,7 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
                         
                 TextButton(
                   onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                          builder: (context) => const AboutUsScreen()),
-                    );
+                   
                   },
                   child: const Text(
                     'About Us',

@@ -2,15 +2,12 @@ import 'dart:ui';
 import 'package:flutter/material.dart';
 import 'package:adminrenewa/data/boxes_data.dart';
 import 'package:adminrenewa/data/campaigns_data.dart';
-import 'package:adminrenewa/screens/about_us.dart';
 import 'package:adminrenewa/screens/campaigns/aquaconserve_campaign.dart';
-import 'package:renewa/screens/campaigns/cleancommute.dart';
-import 'package:renewa/screens/campaigns/ecoharvest.dart';
-import 'package:renewaa/screens/campaigns/enviroshots.dart';
-import 'package:renewa/screens/campaigns/greensnap_campaign.dart';
-import 'package:renewa/screens/campaigns/mangroove.dart';
-import 'package:renewa/screens/contactus_page.dart';
-import 'package:renewa/widgets/main_drawer.dart';
+import 'package:adminrenewa/screens/campaigns/cleancommute.dart';
+import 'package:adminrenewa/screens/campaigns/ecoharvest.dart';
+import 'package:adminrenewa/screens/campaigns/enviroshots.dart';
+import 'package:adminrenewa/screens/campaigns/greensnap_campaign.dart';
+import 'package:adminrenewa/screens/campaigns/mangroove.dart';
 
 class GreenCampignsScreen extends StatelessWidget {
   const GreenCampignsScreen({super.key});
@@ -32,7 +29,6 @@ class GreenCampignsScreen extends StatelessWidget {
     ];
 
     return Scaffold(
-      drawer: MainDrawer(),
       body: Stack(
         children: [
           // Background Image
@@ -74,11 +70,7 @@ class GreenCampignsScreen extends StatelessWidget {
                       children: [
                         TextButton(
                           onPressed: () {
-                            Navigator.push(
-                              context,
-                              MaterialPageRoute(
-                                  builder: (context) => const AboutUsScreen()),
-                            );
+                            
                           },
                           child: const Text(
                             'About Us',
@@ -90,12 +82,7 @@ class GreenCampignsScreen extends StatelessWidget {
                         ),
                         TextButton(
                           onPressed: () {
-                            Navigator.push(
-                              context,
-                              MaterialPageRoute(
-                                builder: (context) =>const ContactUsScreen(),
-                              ),
-                            );
+                            
                           },
                           child: const Text(
                             'Contact Us',

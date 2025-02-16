@@ -1,8 +1,6 @@
 import 'dart:ui';
-
 import 'package:flutter/material.dart';
-import 'package:renewa/screens/contactus_page.dart';
-import 'package:renewa/screens/register_page.dart';
+import 'package:adminrenewa/screens/register_page.dart';
 
 
 
@@ -26,10 +24,7 @@ class LoginScreen extends StatelessWidget {
                 const SizedBox(height: 30,),
                 ElevatedButton(
                   onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(builder: (context) => ContactUsScreen()),
-                    );
+                    
                   },
                   child: const Text('Contact Us'),
                 ),

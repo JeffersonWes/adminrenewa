@@ -1,10 +1,8 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:renewa/feed.dart';
-import 'package:renewa/models/campaign_model.dart';
-import 'package:renewa/screens/campaign_quests.dart';
-import 'package:renewa/screens/newFeatures/plantpurchase.dart';
+import 'package:adminrenewa/models/campaign_model.dart';
+
 
 class GreenSnapCampaignScreen extends StatefulWidget {
   const GreenSnapCampaignScreen({super.key, required this.campaign});
@@ -136,12 +134,8 @@ class _GreenSnapCampaignScreenState extends State<GreenSnapCampaignScreen> {
               ),
             ),
             onPressed: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const FeedScreen(),
-                ),
-              );
+                
+              
             },
             child: const Text(
               'Feed',
@@ -178,11 +172,7 @@ class _GreenSnapCampaignScreenState extends State<GreenSnapCampaignScreen> {
                       foregroundColor: Colors.white,
                     ),
                     onPressed: () {
-                      Navigator.of(context).push(
-                        MaterialPageRoute(
-                          builder: (context) => const PlantPurchaseScreen(),
-                        ),
-                      );
+                      
                     },
                     label: const Text('Purchase plants'),
                     icon: const Icon(Icons.shopping_cart),
@@ -367,14 +357,7 @@ class _GreenSnapCampaignScreenState extends State<GreenSnapCampaignScreen> {
                       foregroundColor: Colors.white,
                     ),
                     onPressed: () {
-                      Navigator.of(context).push(
-                        MaterialPageRoute(
-                          builder: (context) => CampaignQuestScreen(
-                            campaign: widget.campaign,
-                            collectionName: widget.campaign.collectionName!,
-                          ),
-                        ),
-                      );
+                     
                     },
                     label: const Text('View Quest'),
                     icon: const Icon(Icons.arrow_forward),

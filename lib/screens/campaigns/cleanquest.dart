@@ -4,7 +4,6 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:adminrenewa/models/campaign_model.dart';
 
-import 'package:adminrenewa/screens/campaigns/passdetails.dart';
 
 class CleanQuestScreen extends StatefulWidget {
   const CleanQuestScreen({super.key, required this.campaign});
@@ -139,10 +138,7 @@ class _CleanQuestScreenState extends State<CleanQuestScreen> {
                         : isCampaignOngoing
                             ? joinQuest
                             : () {
-                                Navigator.of(context).push(MaterialPageRoute(
-                                  builder: (context) =>const  PassDetailsScreen(
-                                      ),
-                                ));
+                                
                               },
                     icon: isJoining
                         ? const CircularProgressIndicator(color: Colors.white)

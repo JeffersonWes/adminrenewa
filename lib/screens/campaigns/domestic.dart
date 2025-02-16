@@ -111,12 +111,8 @@ class _DomesticScreenState extends State<DomesticScreen> {
               ),
             ),
             onPressed: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const FeedScreen(),
-                ),
-              );
+            
+            
             },
             child: const Text(
               'Feed',
@@ -294,14 +290,7 @@ class _DomesticScreenState extends State<DomesticScreen> {
                       foregroundColor: Colors.white,
                     ),
                     onPressed: () {
-                      Navigator.of(context).push(
-                        MaterialPageRoute(
-                          builder: (context) => CampaignQuestScreen(
-                            campaign: widget.campaign,
-                            collectionName: widget.campaign.collectionName!,
-                          ),
-                        ),
-                      );
+                     
                     },
                     label: const Text('View Quest'),
                     icon: const Icon(Icons.arrow_forward),

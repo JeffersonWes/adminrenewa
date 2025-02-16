@@ -1,12 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
-import 'package:renewa/data/campaigns_data.dart';
-import 'package:renewa/feed.dart';
-import 'package:renewa/models/campaign_model.dart';
-import 'package:renewa/screens/newFeatures/citizens.dart';
-import 'package:renewa/screens/newFeatures/collection_workers.dart';
-import 'package:renewa/screens/newFeatures/dealers.dart';
+import 'package:adminrenewa/data/campaigns_data.dart';
+import 'package:adminrenewa/models/campaign_model.dart';
+
 
 class RecyclingScreen extends StatefulWidget {
   final Campaign campaign;
@@ -81,12 +78,8 @@ class _RecyclingScreenState extends State<RecyclingScreen> {
               ),
             ),
             onPressed: () {
-              Navigator.push(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const FeedScreen(),
-                ),
-              );
+           
+                
             },
             child: const Text(
               'Feed',
@@ -160,14 +153,7 @@ class _RecyclingScreenState extends State<RecyclingScreen> {
     if (_userRole == 'Citizen') {
       return ElevatedButton(
           onPressed: () {
-            Navigator.of(context).push(
-              MaterialPageRoute(
-                builder: (context) => CitizenScreen(
-                  campaign: campaigns[13],
-                  collectionName: campaigns[13].collectionName ?? 'Recycling',
-                ),
-              ),
-            );
+           
           },
           style: ElevatedButton.styleFrom(
               backgroundColor: const Color.fromARGB(255, 175, 226, 130),
@@ -182,14 +168,7 @@ class _RecyclingScreenState extends State<RecyclingScreen> {
     } else if (_userRole == 'Collection Worker') {
       return ElevatedButton(
         onPressed: () {
-          Navigator.of(context).push(
-            MaterialPageRoute(
-              builder: (context) => CollectionWorkersScreen(
-                campaign: campaigns[13],
-                collectionName: campaigns[13].collectionName ?? 'Recycling',
-              ),
-            ),
-          );
+          
         },
         style: ElevatedButton.styleFrom(
             backgroundColor: const Color.fromARGB(255, 175, 226, 130),
@@ -205,14 +184,7 @@ class _RecyclingScreenState extends State<RecyclingScreen> {
     } else if (_userRole == 'Dealer') {
       return ElevatedButton(
         onPressed: () {
-          Navigator.of(context).push(
-            MaterialPageRoute(
-              builder: (context) => DealersScreen(
-                campaign: campaigns[13],
-                collectionName: campaigns[13].collectionName ?? 'Recycling',
-              ),
-            ),
-          );
+          
         },
         style: ElevatedButton.styleFrom(
             backgroundColor: const Color.fromARGB(255, 175, 226, 130),
