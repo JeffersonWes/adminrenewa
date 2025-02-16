@@ -268,20 +268,7 @@ class _RegistrationScreenState extends State<RegistrationScreen> {
                               ),
                             const SizedBox(height: 10),
                             // Switch Between Login/Sign Up
-                            TextButton(
-                              onPressed: () {
-                                setState(() {
-                                  _isLogin = !_isLogin;
-                                });
-                              },
-                              child: Text(
-                                _isLogin
-                                    ? 'Create an account'
-                                    : 'I already have an account',
-                                style: const TextStyle(
-                                    color: Colors.white, fontSize: 16),
-                              ),
-                            ),
+                            
                           ],
                         ),
                       ),

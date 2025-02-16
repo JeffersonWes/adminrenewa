@@ -51,7 +51,7 @@ class _MyAppState extends ConsumerState<MyApp> {
 }
 
 class AuthStateScreen extends ConsumerStatefulWidget {
-  AuthStateScreen({super.key});
+  const AuthStateScreen({super.key});
   
 
     @override

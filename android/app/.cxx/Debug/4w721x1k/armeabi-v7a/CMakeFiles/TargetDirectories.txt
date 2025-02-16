@@ -1,0 +1,2 @@
+/Users/pratikab/Developer/ProjectAdmin/adminrenewa/android/app/.cxx/Debug/4w721x1k/armeabi-v7a/CMakeFiles/edit_cache.dir
+/Users/pratikab/Developer/ProjectAdmin/adminrenewa/android/app/.cxx/Debug/4w721x1k/armeabi-v7a/CMakeFiles/rebuild_cache.dir
