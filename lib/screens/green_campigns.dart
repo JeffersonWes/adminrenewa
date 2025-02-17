@@ -1,4 +1,6 @@
 import 'dart:ui';
+import 'package:adminrenewa/screens/about_us.dart';
+import 'package:adminrenewa/screens/contact_submissions.dart';
 import 'package:adminrenewa/screens/submissions.dart';
 import 'package:adminrenewa/widgets/main_drawer.dart';
 import 'package:flutter/material.dart';
@@ -75,7 +77,10 @@ class GreenCampignsScreen extends StatelessWidget {
                       children: [
                         TextButton(
                           onPressed: () {
-                            
+                            Navigator.of(context).push(
+                              MaterialPageRoute(
+                                  builder: (ctx) => const AboutUsScreen()),
+                            );
                           },
                           child: const Text(
                             'About Us',
@@ -87,7 +92,11 @@ class GreenCampignsScreen extends StatelessWidget {
                         ),
                         TextButton(
                           onPressed: () {
-                            
+                            Navigator.push(
+                              context,
+                              MaterialPageRoute(
+                                  builder: (_) => const ContactUsScreen()),
+                            );
                           },
                           child: const Text(
                             'Contact Us',

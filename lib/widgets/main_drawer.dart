@@ -15,38 +15,7 @@ class MainDrawer extends ConsumerStatefulWidget {
 
 class _MainDrawerState extends ConsumerState<MainDrawer> {
   final authenticatedUser = FirebaseAuth.instance.currentUser!;
-  String? _subscriptionType;
-  bool _isLoading = true;
 
-  @override
-  void initState() {
-    super.initState();
-    _fetchSubscriptionType();
-  }
-
-  Future<void> _fetchSubscriptionType() async {
-    setState(() {
-      _isLoading = true;
-    });
-    try {
-      final userDoc = await FirebaseFirestore.instance
-          .collection('Users')
-          .doc(authenticatedUser.uid)
-          .get();
-
-      if (userDoc.exists) {
-        setState(() {
-          _subscriptionType = userDoc.data()?['subscription_type'];
-        });
-      }
-    } catch (e) {
-      print("Error fetching subscription type: $e");
-    } finally {
-      setState(() {
-        _isLoading = false;
-      });
-    }
-  }
 
   Future<String> _getUserName() async {
     final userDoc = await FirebaseFirestore.instance
@@ -206,7 +175,7 @@ class _MainDrawerState extends ConsumerState<MainDrawer> {
             ),
             onTap: () {
               Navigator.of(context).push(
-                MaterialPageRoute(builder: (ctx) =>  PrivacyPolicyScreen()),
+                MaterialPageRoute(builder: (ctx) => const PrivacyPolicyScreen()),
               );
             },
           ),
@@ -224,7 +193,6 @@ class _MainDrawerState extends ConsumerState<MainDrawer> {
                   ),
             ),
             onTap: () {
-              
               FirebaseAuth.instance.signOut();
             },
           ),
