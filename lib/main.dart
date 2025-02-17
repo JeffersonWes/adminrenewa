@@ -43,9 +43,9 @@ class _MyAppState extends ConsumerState<MyApp> {
     
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Renewa',
+      title: 'AdminRenewa',
       theme: theme,
-      home: AuthStateScreen(),
+      home: const AuthStateScreen(),
     );
   }
 }

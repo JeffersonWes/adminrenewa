@@ -1,13 +1,9 @@
 import 'dart:ui';
+import 'package:adminrenewa/screens/submissions.dart';
+import 'package:adminrenewa/widgets/main_drawer.dart';
 import 'package:flutter/material.dart';
 import 'package:adminrenewa/data/boxes_data.dart';
 import 'package:adminrenewa/data/campaigns_data.dart';
-import 'package:adminrenewa/screens/campaigns/aquaconserve_campaign.dart';
-import 'package:adminrenewa/screens/campaigns/cleancommute.dart';
-import 'package:adminrenewa/screens/campaigns/ecoharvest.dart';
-import 'package:adminrenewa/screens/campaigns/enviroshots.dart';
-import 'package:adminrenewa/screens/campaigns/greensnap_campaign.dart';
-import 'package:adminrenewa/screens/campaigns/mangroove.dart';
 
 class GreenCampignsScreen extends StatelessWidget {
   const GreenCampignsScreen({super.key});
@@ -16,19 +12,28 @@ class GreenCampignsScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     // List of screens corresponding to each box
     final List<Widget> screens = [
-      GreenSnapCampaignScreen(
+      SubmissionsScreen(
         campaign: campaigns[0],
       ),
-      const AquaConserveCampaignScreen(),
-      const EcoHarvestScreen(),
-      CleanCommuteScreen(
+      SubmissionsScreen(
+        campaign: campaigns[1],
+      ),
+      SubmissionsScreen(
+        campaign: campaigns[3],
+      ),
+      SubmissionsScreen(
         campaign: campaigns[12],
       ),
-      const EnviroshotsScreen(),
-      MangroveScreen(),
+      SubmissionsScreen(
+        campaign: campaigns[13],
+      ),
+      SubmissionsScreen(
+        campaign: campaigns[1],
+      ),
     ];
 
     return Scaffold(
+      drawer: const MainDrawer(),
       body: Stack(
         children: [
           // Background Image
@@ -59,7 +64,7 @@ class GreenCampignsScreen extends StatelessWidget {
                       ),
                     ),
                     const Text(
-                      'renewa', // Replace with your log.jpeg in assets
+                      'AdminRenewa', // Replace with your log.jpeg in assets
                       style: TextStyle(
                         color: Colors.black,
                         fontSize: 24,
