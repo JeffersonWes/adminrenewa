@@ -1,0 +1,2 @@
+/Users/jeffersonwesley/Developer/ProjectAdminRenewa/adminrenewa/android/app/.cxx/Debug/43602796/x86/CMakeFiles/edit_cache.dir
+/Users/jeffersonwesley/Developer/ProjectAdminRenewa/adminrenewa/android/app/.cxx/Debug/43602796/x86/CMakeFiles/rebuild_cache.dir
