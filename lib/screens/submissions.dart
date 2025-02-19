@@ -45,7 +45,7 @@ class _SubmissionsScreenState extends State<SubmissionsScreen> {
 
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Feed'),
+        title: const Text('Submissions'),
       ),
       body: StreamBuilder<QuerySnapshot>(
         stream: FirebaseFirestore.instance
