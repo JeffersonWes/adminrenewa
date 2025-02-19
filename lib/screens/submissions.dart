@@ -1,4 +1,5 @@
 import 'package:adminrenewa/models/campaign_model.dart';
+import 'package:adminrenewa/screens/quiz_submissions.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
@@ -46,6 +47,22 @@ class _SubmissionsScreenState extends State<SubmissionsScreen> {
     return Scaffold(
       appBar: AppBar(
         title: const Text('Submissions'),
+        actions: [
+          // Show the "Quiz" button if this campaign is the special campaign
+          if (widget.campaign.title == "Terrace Snap")
+            TextButton(
+              onPressed: () {
+                Navigator.push(
+              context,
+              MaterialPageRoute(builder: (context) => SubmissionsListScreen()),
+            );
+              },
+              child: const Text(
+                'Quiz',
+                style: TextStyle(color: Color.fromARGB(255, 0, 0, 0)),
+              ),
+            ),
+        ],
       ),
       body: StreamBuilder<QuerySnapshot>(
         stream: FirebaseFirestore.instance
